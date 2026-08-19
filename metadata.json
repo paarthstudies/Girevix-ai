@@ -1,0 +1,6 @@
+{
+  "name": "Girevix AI",
+  "description": "Enterprise Multi-Agent Complaint Resolution Platform with AI Routing, RAG, SLA Tracking, and Citizen Portal.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
